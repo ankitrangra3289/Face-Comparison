@@ -1,0 +1,8 @@
+tensorflow-cpu==2.15
+keras-facenet
+mtcnn
+opencv-python
+pillow
+scikit-learn
+numpy==1.26.4
+scipy==1.11.4
